@@ -1,0 +1,1 @@
+In, past I solved Nonlinear pendulum equation by RK4 method, but here i am solving that using scipy, i.e. solve_ivp, which is much simpler approach compare to RK4 method.
