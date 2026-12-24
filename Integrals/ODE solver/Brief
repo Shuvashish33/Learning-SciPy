@@ -1,0 +1,4 @@
+- I have already solved some ordinary differential equation using solve_ivp and ideint. Those can be found jut after opening the inintegrals file.
+- Here, I have solved some second degree ordinary differential equations whose boundary conditions are given and we don't know the intial conditions of the function or its derivative's.
+Hence, I have used solve_bvp
+Also,  solved time independent Schrodiger equation uquation using BVP and the explanation and limitations are also given the the Jupyter Notebook's markdown.
